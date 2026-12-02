@@ -4,7 +4,7 @@
 export const heroConfig = {
   // Elnara's photo (file in public/Images). Set to null to show the monogram placeholder.
   // BASE_URL keeps the path working under the GitHub Pages sub-folder.
-  // Cut-out (transparent background) made from Master/elnara-brushes-flying.jpg.
+  // Cut-out (transparent background) made from Master/elnara-brushes.jpg.
   photo: `${import.meta.env.BASE_URL}Images/elnara-cutout.webp`,
 
   counters: [

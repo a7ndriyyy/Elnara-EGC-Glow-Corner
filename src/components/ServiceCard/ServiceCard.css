@@ -118,7 +118,7 @@
   line-height: 1.15;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: var(--gold-light);
+  color: #fff;
 }
 
 .svc-card__flip-icon {
@@ -141,10 +141,10 @@
   top: 14px;
   left: 14px;
   padding: 6px 12px;
-  border: 0.5px solid var(--gold);
+  border: 0.5px solid rgba(255, 255, 255, .45);
   border-radius: 999px;
   background: rgba(15, 13, 11, .75);
-  color: var(--gold-light);
+  color: #fff;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 1.2px;
@@ -166,6 +166,7 @@
 }
 
 .svc-card__title--back {
+  color: var(--text);
   font-size: clamp(18px, 1.6vw, 23px);
 }
 
@@ -305,10 +306,10 @@
   place-items: center;
   width: 64px;
   height: 64px;
-  border: 1px solid var(--gold);
+  border: 1px solid rgba(255, 255, 255, .45);
   border-radius: 50%;
   background: rgba(15, 13, 11, .7);
-  color: var(--gold);
+  color: #fff;
   font-size: 26px;
   transform: translate(-50%, -60%);
 }

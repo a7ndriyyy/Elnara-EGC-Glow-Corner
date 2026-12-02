@@ -46,7 +46,7 @@
   padding: 6px 12px;
   border-radius: 999px;
   background: var(--gold-grad);
-  color: #0F0D0B;
+  color: #fff;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 1.2px;
@@ -55,8 +55,8 @@
 
 .promo-card__badge--new {
   background: rgba(15, 13, 11, .8);
-  border: 0.5px solid var(--gold);
-  color: var(--gold-light);
+  border: 0.5px solid rgba(255, 255, 255, .45);
+  color: #fff;
 }
 
 .promo-card__body {

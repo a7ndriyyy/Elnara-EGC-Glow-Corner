@@ -196,7 +196,7 @@
   filter: grayscale(.4);
   transition: opacity .6s ease, filter .6s ease, transform 1.2s var(--ease-soft);
 }
-.why__tile--hero:hover .why__photo { opacity: .8; filter: none; transform: scale(1.04); }
+.why__tile--hero:hover .why__photo { opacity: .9; filter: none; transform: scale(1.04); }
 .why__tile--hero .why__value .counter__value { font-size: clamp(96px, 11vw, 160px); }
 .why__tile-body { display: grid; gap: 8px; max-width: 52%; }
 
@@ -332,7 +332,7 @@
   border: 0;
   border-radius: 18px;
   background: var(--gold-grad);
-  color: #1a140c;
+  color: #fff;
   font: inherit;
   font-size: 15px;
   font-weight: 700;

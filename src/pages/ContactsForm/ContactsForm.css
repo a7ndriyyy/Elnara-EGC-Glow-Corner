@@ -323,7 +323,7 @@
 
 .contactsform__social:hover {
   transform: translateY(-5px);
-  color: white;
+  color: var(--text);
 }
 
 .contactsform__social-glow {
@@ -475,14 +475,14 @@
   background: var(--gold-grad);
   border: none;
   border-radius: var(--radius-btn);
-  color: white;
+  color: #fff;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
   overflow: hidden;
   transition: all 0.3s ease;
   margin-top: 1rem;
-  border: 1px solid var(--gold);
+  border: 1px solid var(--line-soft);
 }
 
 .contactsform__submit:hover:not(:disabled) {
@@ -525,7 +525,7 @@
 .contactsform__submit-spinner {
   width: 20px;
   height: 20px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  border: 2px solid var(--line-soft);
   border-top-color: var(--line-soft);
   border-radius: 50%;
   animation: contactsformSpin 0.8s linear infinite;

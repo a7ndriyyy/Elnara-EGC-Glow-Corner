@@ -1,7 +1,7 @@
 /* Services Page Styles */
 .services-page {
   background: var(--bg);
-  color: #ffffff;
+  color: var(--text);
   overflow-x: hidden;
 }
 
@@ -99,6 +99,7 @@
 }
 
 .services-hero__title {
+  color: #fff;
   font-size: 4rem;
   font-weight: 300;
   line-height: 1.2;
@@ -108,7 +109,7 @@
 
 .services-hero__title span {
   display: block;
-  color: var(--gold);
+  color: rgba(255, 255, 255, .85);
   font-weight: 600;
   font-size: 2.5rem;
   margin-top: 0.5rem;
@@ -121,6 +122,11 @@
   margin: 0 auto 3rem;
   line-height: 1.8;
 }
+
+/* over the dark photo: light outline button */
+.services-hero .btn--outline { color: #fff; border-color: rgba(255, 255, 255, .6); }
+.services-hero .btn--outline:hover { background: rgba(255, 255, 255, .12); }
+.services-hero .btn--primary { background: #fff; color: var(--text); }
 
 .services-hero__buttons {
   display: flex;
@@ -145,7 +151,7 @@
   padding: 2rem;
   background: var(--bg-2);
   border-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line-soft);
   transition: all 0.3s ease;
 }
 
@@ -167,7 +173,7 @@
 }
 
 .feature-card p {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-2);
   line-height: 1.6;
   font-size: 0.95rem;
 }
@@ -188,7 +194,7 @@
   overflow: hidden;
   cursor: pointer;
   transition: all 0.3s ease;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line-soft);
 }
 
 .popular-card:hover {
@@ -234,12 +240,12 @@
 .popular-card__content h3 {
   font-size: 1.5rem;
   margin-bottom: 0.5rem;
-  color: #ffffff;
+  color: var(--text);
   font-family: var(--font-title);
 }
 
 .popular-card__content p {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-2);
   font-size: 0.95rem;
   line-height: 1.6;
   margin-bottom: 1.5rem;
@@ -258,7 +264,7 @@
 
 .popular-card__duration {
   font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.5);
+  color: var(--text-2);
   margin-bottom: 0.3rem;
 }
 
@@ -300,9 +306,9 @@
 .filter-btn {
   padding: 0.8rem 2rem;
   background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--line-soft);
   border-radius: var(--radius-btn);
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-2);
   cursor: pointer;
   transition: all 0.3s ease;
   font-size: 0.95rem;
@@ -315,7 +321,7 @@
 
 .filter-btn.active {
   background: var(--gold);
-  border-color: var(--gold);
+  border-color: var(--line-soft);
   color: var(--bg);
 }
 
@@ -328,7 +334,7 @@
   overflow: hidden;
   cursor: pointer;
   transition: all 0.3s ease;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line-soft);
 }
 
 .service-card:hover {
@@ -359,7 +365,7 @@
 .service-card__content h3 {
   font-size: 1.2rem;
   margin-bottom: 0.3rem;
-  color: #ffffff;
+  color: var(--text);
 }
 
 .service-card__name-en {
@@ -374,12 +380,12 @@
   align-items: center;
   justify-content: space-between;
   padding-top: 1rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--line-soft);
 }
 
 .service-card__duration {
   font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.5);
+  color: var(--text-2);
 }
 
 .service-card__price {
@@ -434,12 +440,12 @@
 .process-step__content h3 {
   font-size: 1.5rem;
   margin-bottom: 0.5rem;
-  color: #ffffff;
+  color: var(--text);
   font-family: var(--font-title);
 }
 
 .process-step__content p {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-2);
   line-height: 1.6;
 }
 
@@ -483,7 +489,7 @@
 
 .cta__content p {
   font-size: 1.2rem;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--text-2);
   margin-bottom: 2rem;
 }
 
@@ -517,7 +523,7 @@
   overflow-y: auto;
   background: var(--bg-2);
   border-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--line-soft);
 }
 
 .modal__close {
@@ -528,8 +534,8 @@
   height: 40px;
   border-radius: 50%;
   background: rgba(0, 0, 0, 0.5);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #ffffff;
+  border: 1px solid var(--line-soft);
+  color: #fff;
   font-size: 1.5rem;
   cursor: pointer;
   z-index: 10;
@@ -583,8 +589,8 @@
   gap: 2rem;
   margin-bottom: 2rem;
   padding: 1.5rem 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
 }
 
 .modal__price {
@@ -594,11 +600,11 @@
 }
 
 .modal__duration {
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--text-2);
 }
 
 .modal__description {
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--text-2);
   line-height: 1.8;
   margin-bottom: 2rem;
 }
@@ -610,7 +616,7 @@
 .modal__features h3 {
   font-size: 1.1rem;
   margin-bottom: 1rem;
-  color: #ffffff;
+  color: var(--text);
 }
 
 .modal__features ul {
@@ -619,7 +625,7 @@
 }
 
 .modal__features li {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-2);
   margin-bottom: 0.5rem;
   padding-left: 1.5rem;
   position: relative;
@@ -639,7 +645,7 @@
 .modal__brands h3 {
   font-size: 1.1rem;
   margin-bottom: 1rem;
-  color: #ffffff;
+  color: var(--text);
 }
 
 .brand-tags {
@@ -651,10 +657,10 @@
 .brand-tag {
   padding: 0.3rem 1rem;
   background: rgba(29, 25, 20, 0.60);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--line-soft);
   border-radius: 20px;
   font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-2);
 }
 
 .modal__btn {
@@ -1312,14 +1318,14 @@
   background: var(--gold-grad);
   border: none;
   border-radius: var(--radius-btn);
-  color: white;
+  color: #fff;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
   overflow: hidden;
   transition: all 0.3s ease;
   margin-top: 1rem;
-  border: 1px solid var(--gold);
+  border: 1px solid var(--line-soft);
 }
 
 .services__modal-submit:hover:not(:disabled) {
@@ -1361,7 +1367,7 @@
 .services__modal-spinner {
   width: 20px;
   height: 20px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  border: 2px solid var(--line-soft);
   border-top-color: var(--line-soft);
   border-radius: 50%;
   animation: servicesModalSpin 0.8s linear infinite;
