@@ -33,8 +33,8 @@
   height: 8px;
   flex: 0 0 8px;
   border-radius: 50%;
-  background: #0F0D0B;
-  box-shadow: 0 0 0 4px rgba(15, 13, 11, 0.18);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.2);
 }
 .site-booking-cta__arrow {
   font-size: 1.1rem;
@@ -56,5 +56,3 @@
   background: #f4f1eb;
   color-scheme: light;
 }
-/* the navbar is see-through on the dark site; over cream it would look grey */
-.site-layout--light .navbar { background: rgba(15, 13, 11, 0.98); }

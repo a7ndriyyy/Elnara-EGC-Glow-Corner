@@ -52,7 +52,7 @@
   border-radius: 999px;
   background: rgba(10, 9, 7, .55);
   backdrop-filter: blur(6px);
-  color: var(--gold-light);
+  color: #fff;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -87,8 +87,8 @@
 }
 .ptile:hover .ptile__go {
   background: var(--gold);
-  border-color: var(--gold);
-  color: #1a140c;
+  border-color: rgba(255, 255, 255, .45);
+  color: #fff;
   transform: rotate(45deg);
 }
 .ptile:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
@@ -257,15 +257,15 @@
   font-size: 12.5px;
 }
 .scard__meta span { display: inline-flex; align-items: center; gap: 5px; }
-.scard__meta svg { color: var(--gold-light); }
+.scard__meta svg { color: rgba(255, 255, 255, .85); }
 .scard__meta strong {
   font-family: var(--font-title);
   font-size: 18px;
   font-weight: 500;
-  color: var(--gold-light);
+  color: #fff;
 }
 .scard__desc {
-  color: var(--gold-light);
+  color: rgba(255, 255, 255, .85);
   font-size: 11px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -282,7 +282,7 @@
   height: 40px;
   border-radius: 50%;
   background: var(--gold);
-  color: #1a140c;
+  color: #fff;
   font-size: 18px;
   opacity: 0;
   transform: scale(.7) rotate(-45deg);

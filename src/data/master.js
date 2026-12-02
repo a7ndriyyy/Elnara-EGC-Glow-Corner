@@ -6,7 +6,7 @@ const img = (path) => `${import.meta.env.BASE_URL}Images/${path}`;
 
 export const masterPhotos = {
   main: {
-    src: img("Master/elnara-brushes.jpg"),
+    src: img("Master/elnara-brushes-flying.jpg"),
     alt: {
       uk: "Ельнара з пензлями для макіяжу",
       en: "Elnara with makeup brushes",
@@ -42,7 +42,7 @@ export const masterPhotos = {
       alt: { uk: "Ельнара", en: "Elnara", fr: "Elnara", ru: "Эльнара" },
     },
     {
-      src: img("Master/elnara-brushes-flying.jpg"),
+      src: img("Master/elnara-brushes.jpg"),
       alt: { uk: "Ельнара", en: "Elnara", fr: "Elnara", ru: "Эльнара" },
     },
     {

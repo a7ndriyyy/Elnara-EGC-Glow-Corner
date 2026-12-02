@@ -69,8 +69,8 @@ export default function MasterHero() {
               className="mhero__photo"
               src={photo}
               alt={t("hero.photoAlt")}
-              width="655"
-              height="1094"
+              width="850"
+              height="981"
               fetchPriority="high"
             />
           ) : (
