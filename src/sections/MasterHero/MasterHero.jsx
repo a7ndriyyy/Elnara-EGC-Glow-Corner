@@ -5,6 +5,8 @@ import { heroConfig } from "../../data/heroConfig";
 import { useLanguage } from "../../i18n/LanguageContext";
 import "./MasterHero.css";
 
+const BRAND = "EGC — Elnara Glow Corner";
+
 /**
  * First screen of the home page (TZ step 2): on the left her title, signature
  * name, a short intro, three animated counters and the two main actions; on
@@ -32,10 +34,13 @@ export default function MasterHero() {
         <div className="mhero__content">
           <p className="mhero__eyebrow">{t("hero.eyebrow")}</p>
 
-          <h1 className="mhero__name" id="mhero-name">
+          {/* Full salon name: EGC — Elnara Glow Corner (brand, not translated) */}
+          <h1 className="mhero__name" id="mhero-name" aria-label={BRAND}>
             <span className="mhero__corner mhero__corner--tl" aria-hidden="true" />
             <span className="mhero__corner mhero__corner--br" aria-hidden="true" />
-            <span className="mhero__sign">{name}</span>
+            <span className="mhero__mono" aria-hidden="true">EGC</span>
+            <span className="mhero__sign" aria-hidden="true">Elnara</span>
+            <span className="mhero__tagline" aria-hidden="true">Glow Corner</span>
           </h1>
 
           <p className="mhero__about">{t("hero.about")}</p>

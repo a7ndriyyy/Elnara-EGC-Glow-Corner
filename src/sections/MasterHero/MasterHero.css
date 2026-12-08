@@ -16,7 +16,7 @@
   width: min(1200px, calc(100% - 32px));
   margin: 0 auto;
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
   gap: clamp(40px, 6vw, 96px);
 }
@@ -52,14 +52,20 @@
 
 .mhero__photo {
   display: block;
-  height: min(84svh, 780px);
-  width: auto;
-  max-width: 100%;
+  /* big on desktop: wider than its column, centred, cut by the section edge */
+  width: min(128%, 820px);
+  height: auto;
+  max-height: 92svh;
+  max-width: none;
+  flex: none;
   object-fit: contain;
   object-position: bottom;
   /* legs fade into the page instead of a hard cut */
-  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 99%);
-  mask-image: linear-gradient(to bottom, #000 80%, transparent 99%);
+  /* the original photo is cropped at the bottom and on the left: fade both edges */
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 99%), linear-gradient(to right, transparent 0%, #000 14%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 99%), linear-gradient(to right, transparent 0%, #000 14%);
+  mask-composite: intersect;
 }
 
 .mhero__placeholder {
@@ -109,8 +115,10 @@
 /* signature name in a thin gold frame with corner accents */
 .mhero__name {
   position: relative;
+  display: grid;
+  justify-items: center;
   margin: 4px 0;
-  padding: 6px 34px 14px;
+  padding: 18px 40px 20px;
   border: 0.5px solid var(--line);
   text-transform: none;
   letter-spacing: 0;
@@ -130,12 +138,46 @@
   display: block;
   font-family: var(--font-sign);
   font-weight: 400;
-  font-size: clamp(64px, 8vw, 104px);
-  line-height: 1.1;
+  font-size: clamp(72px, 8.4vw, 122px);
+  line-height: 1;
+  margin: 2px 0 4px;
+  padding: 0 .12em;
   background: var(--gold-grad);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+/* "EGC" monogram above the signature, between two hairlines */
+.mhero__mono {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-title);
+  font-size: clamp(16px, 1.5vw, 21px);
+  font-weight: 600;
+  letter-spacing: .6em;
+  margin-right: -.6em; /* letter-spacing adds space after the last letter */
+  color: var(--text);
+}
+.mhero__mono::before,
+.mhero__mono::after {
+  content: "";
+  width: clamp(28px, 3vw, 44px);
+  height: 1px;
+  background: var(--line);
+}
+.mhero__mono::after { margin-left: -.6em; }
+
+/* "Glow Corner" under the signature */
+.mhero__tagline {
+  font-family: var(--font-title);
+  font-size: clamp(17px, 1.7vw, 24px);
+  font-weight: 500;
+  letter-spacing: .42em;
+  margin-right: -.42em;
+  text-transform: uppercase;
+  color: var(--text-2);
 }
 
 .mhero__corner {
@@ -227,7 +269,7 @@
   }
 
   .mhero__media { order: -1; }
-  .mhero__photo { height: min(64svh, 560px); }
+  .mhero__photo { width: auto; height: min(64svh, 560px); max-width: 100%; }
 
   .mhero__content {
     align-items: center;
@@ -241,7 +283,9 @@
 @media (max-width: 520px) {
   .mhero { padding: 28px 0 48px; }
   .mhero__photo { height: min(58svh, 440px); }
-  .mhero__name { padding: 4px 22px 10px; }
+  .mhero__name { padding: 14px 20px 16px; }
+  .mhero__mono { letter-spacing: .45em; margin-right: -.45em; }
+  .mhero__tagline { letter-spacing: .3em; margin-right: -.3em; }
   .mhero__eyebrow { font-size: 12px; letter-spacing: 2px; }
   .mhero__about { font-size: 14px; }
   .mhero__stat { padding: 14px 4px; }
